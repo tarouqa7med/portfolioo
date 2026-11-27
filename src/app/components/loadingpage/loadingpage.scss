@@ -1,0 +1,45 @@
+
+
+
+.loading {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        background-color: tan;
+
+        .container {
+
+                .name {
+                        letter-spacing: 5px;
+                        filter: drop-shadow(0 0 2px);
+                }
+                .job {
+                        filter: drop-shadow(0 0 2px);
+                }
+        }
+}
+
+/* HTML: <div class="loader"></div> */
+.loader {
+        width: fit-content;
+        font-size: 40px;
+        font-family: system-ui, sans-serif;
+        font-weight: bold;
+        text-transform: uppercase;
+        color: #0000;
+        -webkit-text-stroke: 1px #000;
+        background:
+        linear-gradient(90deg, #0000 33%, #000 0 67%, #0000 0) 0/300% 100% no-repeat text;
+        animation: l2 1s linear infinite;
+}
+
+.loader:before {
+        content: "Loading";
+}
+
+@keyframes l2 {
+        0% {
+                background-position: 100%
+        }
+}

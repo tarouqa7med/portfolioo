@@ -1,0 +1,77 @@
+
+@import "./../../../../public/animated-headline/css/reset.css";
+@import "./../../../../public/animated-headline/css/style.css";
+@import "./../../../../public/loaders.css/loaders.min.css";
+
+header {
+        background: url(/images/me/myProfilePicture.jpg) fixed;
+        background-position: center 10%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+        box-shadow: 0 0 5px 3px var(--sixth-color);
+
+        .container {
+                width: 100%;
+                max-width: 100%;
+                background-color: #000000dd;
+                backdrop-filter: blur(5px);
+                
+                .welcome {
+
+                        & > span {
+                                color: var(--second-color);
+                                filter: drop-shadow(0 0 10px tan) drop-shadow(0 0 1px tan);
+                        }
+                        .name {
+                                font-family: 'Exo 2', sans-serif;
+                                color: tan;
+                                filter: drop-shadow(0 0 10px var(--sixth-color)) drop-shadow(0 0 20px var(--main-color));
+                                animation: pulse 2s ease 500ms infinite normal forwards;
+                        }
+                        .job-name {
+                                position: relative;
+                                font-family: 'Playball', sans-serif;
+                                letter-spacing: 3px;
+                                color: var(--second-color);
+                                filter: drop-shadow(0 0 10px var(--sixth-color)) drop-shadow(0 0 20px var(--main-color));
+
+                                &::after {
+                                        content: "";
+                                        position: absolute;
+                                        top: 50%;
+                                        left: 50%;
+                                        transform: translate(-50%, -50%);
+                                        width: 100%;
+                                        height: 100%;
+                                }
+                        }
+                }
+
+                .loader {
+                        position: absolute;
+                        bottom: 50px;
+
+                        .pacman {
+                                div:nth-child(1),
+                                div:nth-child(2) {
+                                        border-color: tan !important;
+                                        border-right-color: transparent !important;
+                                }
+                                div:nth-child(3),
+                                div:nth-child(4),
+                                div:nth-child(5),
+                                div:nth-child(6) {
+                                        background-color: tan !important;
+                                }
+                        }
+                }
+        }
+}
+
+
+@keyframes pulse {
+        50% {
+                transform: scale(1.15) scaleX(1.15);
+        }
+}

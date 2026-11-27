@@ -1,55 +1,55 @@
 {
-  "hash": "10cbcf48",
-  "configHash": "ae293096",
-  "lockfileHash": "1a0b365f",
-  "browserHash": "a3961813",
+  "hash": "1ada5b37",
+  "configHash": "88709b07",
+  "lockfileHash": "e7d4bc38",
+  "browserHash": "b3185d1a",
   "optimized": {
     "@angular/common": {
       "src": "../../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
       "file": "@angular_common.js",
-      "fileHash": "c6e29e2b",
+      "fileHash": "0f119c8c",
       "needsInterop": false
     },
     "@angular/core": {
       "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
       "file": "@angular_core.js",
-      "fileHash": "b33a072d",
+      "fileHash": "dfa88622",
       "needsInterop": false
     },
     "@angular/platform-browser": {
       "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
       "file": "@angular_platform-browser.js",
-      "fileHash": "372b7405",
+      "fileHash": "9c4faccb",
       "needsInterop": false
     },
     "@angular/platform-server/init": {
       "src": "../../../../../../../node_modules/@angular/platform-server/fesm2022/init.mjs",
       "file": "@angular_platform-server_init.js",
-      "fileHash": "97f30fdc",
+      "fileHash": "4200d637",
       "needsInterop": false
     },
     "@angular/router": {
       "src": "../../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
       "file": "@angular_router.js",
-      "fileHash": "84c783f5",
+      "fileHash": "3ac0d139",
       "needsInterop": false
     },
     "@angular/ssr": {
       "src": "../../../../../../../node_modules/@angular/ssr/fesm2022/ssr.mjs",
       "file": "@angular_ssr.js",
-      "fileHash": "8b7fc13c",
+      "fileHash": "7e2021a5",
       "needsInterop": false
     },
     "@angular/ssr/node": {
       "src": "../../../../../../../node_modules/@angular/ssr/fesm2022/node.mjs",
       "file": "@angular_ssr_node.js",
-      "fileHash": "5623cd1f",
+      "fileHash": "87cd7894",
       "needsInterop": false
     },
     "express": {
       "src": "../../../../../../../node_modules/express/index.js",
       "file": "express.js",
-      "fileHash": "31160e6e",
+      "fileHash": "53b31a53",
       "needsInterop": true
     }
   },

@@ -1,0 +1,32 @@
+
+@mixin resp($breakPoint) {
+        @if($breakPoint == 250) {
+                @media screen and (max-width: 370.98px) {
+                        @content;
+                }
+        }
+
+        @if($breakPoint == 450) {
+                @media screen and (min-width: 371px) {
+                        @content;
+                }
+        }
+
+        @if($breakPoint == 650) {
+                @media screen and (min-width: 571px) {
+                        @content;
+                }
+        }
+
+        @if($breakPoint == 850) {
+                @media screen and (min-width: 768px) {
+                        @content;
+                }
+        }
+
+        @if($breakPoint == 1050) {
+                @media screen and (min-width: 991px) {
+                        @content;
+                }
+        }
+}

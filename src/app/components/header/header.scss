@@ -1,4 +1,5 @@
 
+@use "./../../../styles/responsive" as *;
 @import "./../../../../public/animated-headline/css/reset.css";
 @import "./../../../../public/animated-headline/css/style.css";
 @import "./../../../../public/loaders.css/loaders.min.css";
@@ -28,6 +29,10 @@ header {
                                 color: tan;
                                 filter: drop-shadow(0 0 10px var(--sixth-color)) drop-shadow(0 0 20px var(--main-color));
                                 animation: pulse 2s ease 500ms infinite normal forwards;
+
+                                @include resp(850) {
+                                        font-size: 60px !important;
+                                }
                         }
                         .job-name {
                                 position: relative;
@@ -50,7 +55,30 @@ header {
 
                 .loader {
                         position: absolute;
-                        bottom: 50px;
+
+                        &.loaderBottom {
+                                bottom: 50px;
+                        }
+                        &.loaderRight {
+                                bottom: 200px;
+                                right: 25px;
+                                transform: translate(0, 0) rotate(-90deg);
+                                
+                                @include resp(1050) {
+                                        bottom: 50%;
+                                        right: 40px;
+                                }
+                        }
+                        &.loaderLeft {
+                                bottom: 200px;
+                                left: 25px;
+                                transform: translate(0, 0) rotate(90deg);
+                                
+                                @include resp(1050) {
+                                        bottom: 50%;
+                                        left: 40px;
+                                }
+                        }
 
                         .pacman {
                                 div:nth-child(1),

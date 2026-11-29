@@ -20,11 +20,11 @@ export class Header implements AfterViewInit {
 
         private loadScripts(): void {
                 const jquery = document.createElement('script');
-                jquery.src = '/jquery@2.1.1/dist/jquery.min.js';
+                jquery.src = './../../../../public/jquery@2.1.1/dist/jquery.min.js';
 
                 jquery.onload = () => {
                         const plugin = document.createElement('script');
-                        plugin.src = '/animated-headline/js/main.js';
+                        plugin.src = './../../../../public/animated-headline/js/main.js';
                         document.body.appendChild(plugin);
                 };
                 document.body.appendChild(jquery);

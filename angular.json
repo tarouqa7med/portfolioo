@@ -1,91 +1,90 @@
 {
-  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
-  "version": 1,
-  "cli": {
-    "packageManager": "npm",
-    "analytics": "f49760f5-1511-47e8-a4cf-70ca733f1399"
-  },
-  "newProjectRoot": "projects",
-  "projects": {
-    "Portfolio": {
-      "projectType": "application",
-      "schematics": {
-        "@schematics/angular:component": {
-          "style": "scss"
-        }
-      },
-      "root": "",
-      "sourceRoot": "src",
-      "prefix": "app",
-      "architect": {
-        "build": {
-          "builder": "@angular/build:application",
-          "options": {
-            "browser": "src/main.ts",
-            "tsConfig": "tsconfig.app.json",
-            "inlineStyleLanguage": "scss",
-            "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
-            ],
-            "styles": [
-              "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
-              "src/styles.scss"
-            ],
-            "server": "src/main.server.ts",
-            "outputMode": "server",
-            "security": {
-              "allowedHosts": []
-            },
-            "ssr": {
-              "entry": "src/server.ts"
-            }
-          },
-          "configurations": {
-            "production": {
-              "budgets": [
-                {
-                  "type": "initial",
-                  "maximumWarning": "500kB",
-                  "maximumError": "3MB"
-                },
-                {
-                  "type": "anyComponentStyle",
-                  "maximumWarning": "20kB",
-                  "maximumError": "1024kB"
+        "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+        "version": 1,
+        "cli": {
+                "packageManager": "npm",
+                "analytics": "f49760f5-1511-47e8-a4cf-70ca733f1399"
+        },
+        "newProjectRoot": "projects",
+        "projects": {
+                "Portfolio": {
+                        "projectType": "application",
+                        "schematics": {
+                                "@schematics/angular:component": {
+                                        "style": "scss"
+                                }
+                        },
+                        "root": "",
+                        "sourceRoot": "src",
+                        "prefix": "app",
+                        "architect": {
+                                "build": {
+                                        "builder": "@angular/build:application",
+                                        "options": {
+                                                "browser": "src/main.ts",
+                                                "tsConfig": "tsconfig.app.json",
+                                                "inlineStyleLanguage": "scss",
+                                                "assets": [
+                                                        {
+                                                                "glob": "**/*",
+                                                                "input": "public"
+                                                        }
+                                                ],
+                                                "styles": [
+                                                        "src/styles.scss"
+                                                ],
+                                                "server": "src/main.server.ts",
+                                                "outputMode": "server",
+                                                "security": {
+                                                        "allowedHosts": []
+                                                },
+                                                "ssr": {
+                                                        "entry": "src/server.ts"
+                                                }
+                                        },
+                                        "configurations": {
+                                                "production": {
+                                                        "budgets": [
+                                                                {
+                                                                        "type": "initial",
+                                                                        "maximumWarning": "500kB",
+                                                                        "maximumError": "3MB"
+                                                                },
+                                                                {
+                                                                        "type": "anyComponentStyle",
+                                                                        "maximumWarning": "20kB",
+                                                                        "maximumError": "1024kB"
+                                                                }
+                                                        ],
+                                                        "outputHashing": "all"
+                                                },
+                                                "development": {
+                                                        "optimization": false,
+                                                        "extractLicenses": false,
+                                                        "sourceMap": true
+                                                }
+                                        },
+                                        "defaultConfiguration": "production"
+                                },
+                                "serve": {
+                                        "builder": "@angular/build:dev-server",
+                                        "configurations": {
+                                                "production": {
+                                                        "buildTarget": "Portfolio:build:production"
+                                                },
+                                                "development": {
+                                                        "buildTarget": "Portfolio:build:development"
+                                                }
+                                        },
+                                        "defaultConfiguration": "development"
+                                },
+                                "test": {
+                                        "builder": "@angular/build:unit-test"
+                                },
+                                "deploy": {
+                                        "builder": "angular-cli-ghpages:deploy"
+                                }
+                        }
                 }
-              ],
-              "outputHashing": "all"
-            },
-            "development": {
-              "optimization": false,
-              "extractLicenses": false,
-              "sourceMap": true
-            }
-          },
-          "defaultConfiguration": "production"
-        },
-        "serve": {
-          "builder": "@angular/build:dev-server",
-          "configurations": {
-            "production": {
-              "buildTarget": "Portfolio:build:production"
-            },
-            "development": {
-              "buildTarget": "Portfolio:build:development"
-            }
-          },
-          "defaultConfiguration": "development"
-        },
-        "test": {
-          "builder": "@angular/build:unit-test"
-        },
-        "deploy": {
-          "builder": "angular-cli-ghpages:deploy"
         }
-      }
-    }
-  }
 }

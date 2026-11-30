@@ -1,7 +1,7 @@
 <nav class="navbar navbar-expand-lg p-0">
         <div class="container">
                 <a class="navbar-brand" href="#">
-                        <img class="myProfilePicture img-fluid rounded-circle border-3 border"
+                        <img class="myProfilePicture img-fluid rounded-circle"
                                 src="images/me/myProfilePicture.jpg" width="75px" height="75px" alt="">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -12,26 +12,25 @@
                 <div class="collapse navbar-collapse rounded-5" id="navbarSupportedContent">
                         <ul class="navbar-nav m-auto mb-2 mb-lg-0">
                                 <li class="nav-item m-auto">
-                                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                        <a class="nav-link rounded-3 active" aria-current="page" href="#">Home</a>
                                 </li>
                                 <li class="nav-item m-auto">
-                                        <a class="nav-link" href="#">About Me</a>
+                                        <a class="nav-link rounded-3" href="#">About Me</a>
                                 </li>
                                 <li class="nav-item m-auto">
-                                        <a class="nav-link" href="#">Services</a>
+                                        <a class="nav-link rounded-3" href="#">Services</a>
                                 </li>
                                 <li class="nav-item m-auto">
-                                        <a class="nav-link" href="#">Skills</a>
+                                        <a class="nav-link rounded-3" href="#">Skills</a>
                                 </li>
                                 <li class="nav-item m-auto">
-                                        <a class="nav-link" href="#">Projects</a>
+                                        <a class="nav-link rounded-3" href="#">Projects</a>
                                 </li>
                                 <li class="nav-item m-auto">
-                                        <a class="nav-link" href="#">Contact Me</a>
+                                        <a class="nav-link rounded-3" href="#">Contact Me</a>
                                 </li>
                         </ul>
-                        <button class="theme-btn d-block mx-auto mx-lg-0 mb-4 mb-lg-0" type="button" aria-label="تبديل الثيم" >
-                                <!-- (click)="toggleTheme()" -->
+                        <button class="theme-btn d-block mx-auto mx-lg-0 mb-4 mb-lg-0" type="button" aria-label="تبديل الثيم" (click)="themeService.toggleTheme()">
                                 <span class="btn-wave"></span>
                         
                                 <span class="stars">

@@ -5,9 +5,34 @@ nav {
         left: 0;
         width: 100%;
         z-index: 999;
-        background-color: tan;
+        background-color: var(--myColor-4);
+        transition-duration: 500ms;
 
         .container {
+                .navbar-brand {
+                        position: relative;
+                        
+                        &::before {
+                                content: "";
+                                position: absolute;
+                                bottom: 3px;
+                                left: 50%;
+                                transform: translateX(-50%);
+                                width: 100%;
+                                height: 10px;
+                                border-radius: 50%;
+                                background-color: var(--myColor-1);
+                                filter: blur(2px);
+                                z-index: -1;
+                                transition-duration: 200ms;
+                        }
+                        
+                        .myProfilePicture {
+                                border: 2px solid var(--myColor-1);
+                                transition-duration: 200ms;
+                        }
+                }
+                        
                 .navbar-collapse {
                         .navbar-nav {
                                 margin: 0;
@@ -22,52 +47,53 @@ nav {
 
                                 .nav-item {
                                         position: relative;
-
+                                        transition-duration: 250ms;
+                                        
                                         .nav-link {
-                                                color: var(--fifth-color);
+                                                color: var(--myColor-1);
                                                 filter: drop-shadow(0 0 0);
                                                 font-weight: bolder;
                                                 text-decoration: none;
-                                                transition-duration: 500ms;
+                                                transition-duration: 200ms;
 
-                                                &::before {
+                                                &::before, &::after {
                                                         content: "";
                                                         position: absolute;
-                                                        bottom: -2px;
-                                                        left: 0;
                                                         width: 0;
                                                         height: 2px;
-                                                        background-color: var(--fourth-color);
-                                                        filter: drop-shadow(0 0 5px var(--main-color));
                                                         transition-duration: 1s;
+                                                        background-color: var(--myColor-4);
+                                                }
+                                                &::before {
+                                                        bottom: 3px;
+                                                        left: 0;
                                                 }
                                                 &::after {
-                                                        content: "";
-                                                        position: absolute;
-                                                        bottom: -5px;
+                                                        bottom: 0px;
                                                         right: 0;
-                                                        width: 0;
-                                                        height: 2px;
-                                                        background-color: var(--fourth-color);
-                                                        filter: drop-shadow(0 0 5px var(--main-color));
-                                                        transition-duration: 1s;
                                                 }
                                                 &:hover {
-                                                        color: var(--sixth-color);
-                                                        filter: drop-shadow(0 0 2px);
+                                                        color: var(--myColor-2);
 
-                                                        &::before, &::after {width: 100%;
-                                                                background-color: var(--sixth-color);
+                                                        &::before, &::after {
+                                                                width: 100%;
+                                                                background-color: var(--myColor-1);
                                                                 transition-duration: 350ms;
                                                         }
                                                 }
                                                 &:active {
-                                                        color: var(--fourth-color);
+                                                        color: var(--myColor-1);
 
                                                         &::before, &::after {
-                                                                background-color: var(--fourth-color);
+                                                                background-color: var(--myColor-2);
                                                         }
                                                 }
+                                        }
+                                        &:hover {
+                                                transform: translateY(-3px) scale(1.1);
+                                        }
+                                        &:active {
+                                                transform: translateY(-3px) scale(1.05);
                                         }
                                 }
                         }
@@ -93,7 +119,7 @@ nav {
                                 &:hover {
                                         transform: translateY(-2px);
                                         box-shadow:
-                                                0 12px 26px rgba(11, 87, 208, 0.36),
+                                                0 12px 15px color-mix(in srgb, var(--myColor-1) 60%, transparent 40%),
                                                 inset 0 1px 1px rgba(255, 255, 255, 0.6);
                                 }
                 
@@ -128,8 +154,8 @@ nav {
                         .orb {
                                 position: relative;
                                 z-index: 3;
-                                width: 25px;
-                                height: 25px;
+                                width: 22px;
+                                height: 22px;
                                 margin-right: 6px;
                                 border-radius: 50%;
                                 background: #fde047;

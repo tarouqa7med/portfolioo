@@ -1,0 +1,134 @@
+
+.loading {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        inset: 0;
+        perspective: 1000px;
+        animation: displayNone .5s ease 2s 1 normal forwards;
+        background-color: var(--myColor-same-1);
+        transition-duration: 500ms;
+
+        .getCloseToMe {
+                transform-style: preserve-3d;
+                transform-origin: center center;
+                will-change: transform, opacity;
+                animation: getCloseToMe 1.8s .75s linear forwards;
+
+                .sin-cos-Y-function {
+                        height: 110%;
+                        will-change: transform;
+                        animation: sin-cos-Y-function 1.8s .75s forwards;
+                }
+                .content {
+                        height: 65%;
+                        max-height: 350px;
+                        color: var(--myColor-same-5);
+        
+                        .name {
+                                letter-spacing: 5px;
+                                filter: drop-shadow(0 0 2px);
+                        }
+                        .job {
+                                filter: drop-shadow(0 0 2px);
+                        }
+                }
+        }
+}
+
+/* HTML: <div class="loaderLoading"></div> */
+.loaderLoading {
+        width: fit-content;
+        font-size: 40px;
+        font-family: system-ui, sans-serif;
+        font-weight: bold;
+        text-transform: uppercase;
+        color: #0000;
+        -webkit-text-stroke: 1px var(--myColor-same-5);
+        background:
+        linear-gradient(90deg, #0000 33%, var(--myColor-same-5) 0 67%, #0000 0) 0/300% 100% no-repeat text;
+        animation: l2 1s linear infinite;
+}
+
+.loaderLoading:before {
+        content: "Loading";
+}
+
+/* HTML: <div class="loaderSpinner"></div> */
+.loaderSpinner {
+        width: 50px;
+        aspect-ratio: 1;
+        display: grid;
+        border: 4px solid #0000;
+        border-radius: 50%;
+        border-color: var(--myColor-same-5) #0000;
+        animation: l16 1s infinite linear;
+}
+
+.loaderSpinner::before,
+.loaderSpinner::after {
+        content: "";
+        grid-area: 1/1;
+        margin: 2px;
+        border: inherit;
+        border-radius: 50%;
+}
+
+.loaderSpinner::before {
+        border-color: #f03355 #0000;
+        animation: inherit;
+        animation-duration: .5s;
+        animation-direction: reverse;
+}
+
+.loaderSpinner::after {
+        margin: 8px;
+}
+
+
+// KeyFrames
+
+@keyframes displayNone {
+        0% {
+                opacity: 1;
+        } 99% {
+                opacity: 0;
+        } 100% {
+                display: none;
+        }
+}
+
+@keyframes getCloseToMe {
+        0% {
+                transform: translateZ(0px) scale(1);
+        } 40% {
+                transform: translateZ(300px) scale(1.5);
+        } 100% {
+                transform: translateZ(650px) scale(3);
+        }
+}
+
+@keyframes sin-cos-Y-function {
+        0% {
+                transform: translateY(0vh);
+                animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1);
+        } 40% {
+                transform: translateY(22vh);
+                animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1);
+        } 100% {
+                transform: translateY(-45vh);
+        }
+}
+
+@keyframes l2 {
+        0% {
+                background-position: 100%
+        }
+}
+
+@keyframes l16 {
+        100% {
+                transform: rotate(1turn)
+        }
+}

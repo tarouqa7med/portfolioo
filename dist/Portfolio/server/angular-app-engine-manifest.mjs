@@ -1,6 +1,6 @@
 
 export default {
-  basePath: "/",
+  basePath: "/portfolioo",
   allowedHosts: [],
   supportedLocales: {
   "en-US": ""

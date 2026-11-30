@@ -10,36 +10,39 @@ header {
         background-repeat: no-repeat;
         background-size: cover;
         position: relative;
-        box-shadow: 0 0 5px 3px var(--sixth-color);
+        box-shadow: 0 0 5px 3px var(--myColor-inverted-3);
 
         .container {
                 width: 100%;
                 max-width: 100%;
-                background-color: #000000dd;
+                background-color: #000000bb;
                 backdrop-filter: blur(5px);
+                transition-duration: 500ms;
                 
                 .welcome {
 
                         & > span {
-                                color: var(--second-color);
-                                filter: drop-shadow(0 0 10px tan) drop-shadow(0 0 1px tan);
+                                color: var(--myColor-same-4);
+                                transition-duration: 500ms;
                         }
                         .name {
                                 font-family: 'Exo 2', sans-serif;
-                                color: tan;
-                                filter: drop-shadow(0 0 10px var(--sixth-color)) drop-shadow(0 0 20px var(--main-color));
+                                color: var(--myColor-same-4);
+                                filter: drop-shadow(0 0 10px var(--myColor-same-4));
                                 animation: pulse 2s ease 500ms infinite normal forwards;
-
+                                transition-duration: 500ms;
+                                
                                 @include resp(850) {
                                         font-size: 60px !important;
                                 }
                         }
-                        .job-name {
+                        .cd-intro {
                                 position: relative;
                                 font-family: 'Playball', sans-serif;
                                 letter-spacing: 3px;
-                                color: var(--second-color);
-                                filter: drop-shadow(0 0 10px var(--sixth-color)) drop-shadow(0 0 20px var(--main-color));
+                                color: var(--myColor-inverted-same-5) !important;
+                                filter: drop-shadow(0 0 10px var(--myColor-inverted-same-5)) drop-shadow(0 0 20px var(--myColor-inverted-same-5));
+                                transition-duration: 500ms;
 
                                 &::after {
                                         content: "";
@@ -83,14 +86,16 @@ header {
                         .pacman {
                                 div:nth-child(1),
                                 div:nth-child(2) {
-                                        border-color: tan !important;
+                                        border-color: var(--myColor-3) !important;
                                         border-right-color: transparent !important;
+                                        transition-duration: 500ms;
                                 }
                                 div:nth-child(3),
                                 div:nth-child(4),
                                 div:nth-child(5),
                                 div:nth-child(6) {
-                                        background-color: tan !important;
+                                        background-color: var(--myColor-3) !important;
+                                        transition-duration: 500ms;
                                 }
                         }
                 }

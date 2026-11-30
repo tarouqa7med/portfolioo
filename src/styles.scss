@@ -3,3 +3,58 @@
 @import "@fortawesome/fontawesome-free/css/all.min.css";
 @import "bootstrap";
 
+
+
+/* src/styles.scss */
+
+[data-bs-theme="light"] {
+        --myColor-1: #5c4733;
+        --myColor-2: #8c6d4f;
+        --myColor-3: #c4a484;
+        --myColor-4: #e3d0b9;
+        --myColor-5: #f5ede2;
+        --myColor-same-1: #5c4733;
+        --myColor-same-2: #8c6d4f;
+        --myColor-same-3: #c4a484;
+        --myColor-same-4: #e3d0b9;
+        --myColor-same-5: #f5ede2;
+        --myColor-inverted-1: #e0f2f1;
+        --myColor-inverted-2: #80cbc4;
+        --myColor-inverted-3: #14b8a6;
+        --myColor-inverted-4: #0f766e;
+        --myColor-inverted-5: #083330;
+        --myColor-inverted-same-1: #083330;
+        --myColor-inverted-same-2: #0f766e;
+        --myColor-inverted-same-3: #14b8a6;
+        --myColor-inverted-same-4: #80cbc4;
+        --myColor-inverted-same-5: #e0f2f1;
+}
+
+[data-bs-theme="dark"] {
+        --myColor-1: #e0f2f1;
+        --myColor-2: #80cbc4;
+        --myColor-3: #14b8a6;
+        --myColor-4: #0f766e;
+        --myColor-5: #083330;
+        --myColor-same-1: #083330;
+        --myColor-same-2: #0f766e;
+        --myColor-same-3: #14b8a6;
+        --myColor-same-4: #80cbc4;
+        --myColor-same-5: #e0f2f1;
+        --myColor-inverted-1: #5c4733;
+        --myColor-inverted-2: #8c6d4f;
+        --myColor-inverted-3: #c4a484;
+        --myColor-inverted-4: #e3d0b9;
+        --myColor-inverted-5: #f5ede2;
+        --myColor-inverted-same-1: #5c4733;
+        --myColor-inverted-same-2: #8c6d4f;
+        --myColor-inverted-same-3: #c4a484;
+        --myColor-inverted-same-4: #e3d0b9;
+        --myColor-inverted-same-5: #f5ede2;
+}
+
+body {
+        background-color: var(--myColor-5);
+        transition: background-color 0.3s ease, color 0.3s ease;
+        height: 300vh;
+}

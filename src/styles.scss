@@ -28,6 +28,7 @@
         --myColor-inverted-same-3: #14b8a6;
         --myColor-inverted-same-4: #80cbc4;
         --myColor-inverted-same-5: #e0f2f1;
+        --wb:white;
 }
 
 [data-bs-theme="dark"] {
@@ -51,13 +52,13 @@
         --myColor-inverted-same-3: #c4a484;
         --myColor-inverted-same-4: #e3d0b9;
         --myColor-inverted-same-5: #f5ede2;
+        --wb: black;
 }
 
 body {
-        background-color: var(--myColor-5);
+        background-color: color-mix(in srgb, var(--myColor-5) 50%, var(--wb) 100%);
         transition: background-color 0.3s ease, color 0.3s ease;
         height: 300vh;
-        background: conic-gredient(var(--myColor-4), var(--myColor-3));
 }
 body::-webkit-scrollbar {
         width: 10px;

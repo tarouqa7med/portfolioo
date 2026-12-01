@@ -1,6 +1,6 @@
 
 nav {
-        position: absolute;
+        position: fixed;
         top: 0;
         left: 0;
         width: 100%;
@@ -106,7 +106,7 @@ nav {
                                 border: 1px solid rgba(255, 255, 255, 0.25);
                                 cursor: pointer;
                                 overflow: hidden;
-                                background: linear-gradient(135deg, #38bdf8 0%, #0b57d0 100%);
+                                background: linear-gradient(135deg, var(--myColor-inverted-same-2) 0%, var(--myColor-inverted-same-4) 100%);
                                 box-shadow:
                                         0 8px 22px rgba(11, 87, 208, 0.28),
                                         inset 0 1px 1px rgba(255, 255, 255, 0.5);

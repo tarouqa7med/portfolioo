@@ -27,8 +27,8 @@ header {
                         }
                         .name {
                                 font-family: 'Exo 2', sans-serif;
-                                color: var(--myColor-same-4);
-                                filter: drop-shadow(0 0 10px var(--myColor-same-4));
+                                color: var(--myColor-same-5);
+                                filter: drop-shadow(0 0 10px var(--myColor-same-5));
                                 animation: pulse 2s ease 500ms infinite normal forwards;
                                 transition-duration: 500ms;
                                 
@@ -86,7 +86,7 @@ header {
                         .pacman {
                                 div:nth-child(1),
                                 div:nth-child(2) {
-                                        border-color: var(--myColor-3) !important;
+                                        border-color: var(--myColor-same-5) !important;
                                         border-right-color: transparent !important;
                                         transition-duration: 500ms;
                                 }
@@ -94,7 +94,7 @@ header {
                                 div:nth-child(4),
                                 div:nth-child(5),
                                 div:nth-child(6) {
-                                        background-color: var(--myColor-3) !important;
+                                        background-color: var(--myColor-same-5) !important;
                                         transition-duration: 500ms;
                                 }
                         }

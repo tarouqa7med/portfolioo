@@ -1,14 +1,14 @@
 import { Component, AfterViewInit, Inject, PLATFORM_ID } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
-import { Navbar } from '../navbar/navbar.component';
+import { NavbarComponent } from '../navbar/navbar.component';
 
 @Component({
-        imports: [Navbar],
+        imports: [NavbarComponent],
         selector: 'app-header',
         styleUrl: './header.component.scss',
         templateUrl: './header.component.html',
 })
-export class Header implements AfterViewInit {
+export class HeaderComponent implements AfterViewInit {
 
         constructor(@Inject(PLATFORM_ID) private platformId: object) { }
 

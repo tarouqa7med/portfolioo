@@ -7,6 +7,6 @@ import { ThemeService } from './../../services/theme.service';
         styleUrl: './navbar.component.scss',
         templateUrl: './navbar.component.html',
 })
-export class Navbar {
+export class NavbarComponent {
         public themeService = inject(ThemeService);
 }

@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { LoadingPageComponent } from './loading-page.component';
+import { LoadingPageComponent } from './loadingPage.component';
 
 describe('LoadingPageComponent', () => {
   let component: LoadingPageComponent;

@@ -5,6 +5,6 @@ import { Component } from '@angular/core';
         styleUrl: './loadingPage.component.scss',
         templateUrl: './loadingPage.component.html',
 })
-export class LoadingPage {
+export class LoadingPageComponent {
 
 }

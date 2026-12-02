@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { Header } from './components/header/header.component';
-import { LoadingPage } from './components/loadingPage/loadingPage.component';
+import { HeaderComponent } from './components/header/header.component';
+import { LoadingPageComponent } from './components/loadingPage/loadingPage.component';
+import { MyProjectsComponent } from './components/myProjects/myProjects.component';
 
 @Component({
-  imports: [ Header, LoadingPage],
+  imports: [HeaderComponent, LoadingPageComponent, MyProjectsComponent],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',

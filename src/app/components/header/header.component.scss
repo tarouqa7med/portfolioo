@@ -31,9 +31,16 @@ header {
                                 filter: drop-shadow(0 0 10px var(--myColor-same-5));
                                 animation: pulse 2s ease 500ms infinite normal forwards;
                                 transition-duration: 500ms;
-                                
-                                @include resp(850) {
-                                        font-size: 60px !important;
+                                font-size: 60px;
+
+                                @include resp(650) {
+                                        font-size: 40px !important;
+                                }
+                                @include resp(450) {
+                                        font-size: 30px !important;
+                                }
+                                @include resp(250) {
+                                        font-size: 20px !important;
                                 }
                         }
                         .cd-intro {
@@ -58,30 +65,8 @@ header {
 
                 .loader {
                         position: absolute;
-
-                        &.loaderBottom {
-                                bottom: 50px;
-                        }
-                        &.loaderRight {
-                                bottom: 200px;
-                                right: 25px;
-                                transform: translate(0, 0) rotate(-90deg);
-                                
-                                @include resp(1050) {
-                                        bottom: 50%;
-                                        right: 40px;
-                                }
-                        }
-                        &.loaderLeft {
-                                bottom: 200px;
-                                left: 25px;
-                                transform: translate(0, 0) rotate(90deg);
-                                
-                                @include resp(1050) {
-                                        bottom: 50%;
-                                        left: 40px;
-                                }
-                        }
+                        bottom: 50px;
+                        left: 50%;
 
                         .pacman {
                                 div:nth-child(1),

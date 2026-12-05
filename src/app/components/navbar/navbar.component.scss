@@ -1,4 +1,6 @@
 
+@use "./../../../styles/responsive" as *;
+
 nav {
         position: fixed;
         top: 0;
@@ -35,6 +37,8 @@ nav {
                 }
                         
                 .navbar-collapse {
+                        transition-duration: 500ms;
+
                         .navbar-nav {
                                 margin: 0;
                                 padding: 0;
@@ -46,11 +50,12 @@ nav {
                                 list-style: none;
                                 gap: 20px;
 
-                                .nav-item {
+                                li.nav-item {
                                         position: relative;
                                         transition-duration: 250ms;
                                         
-                                        .nav-link {
+                                        a.nav-link span {
+                                                position: relative;
                                                 color: var(--myColor-1);
                                                 filter: drop-shadow(0 0 0);
                                                 font-weight: bolder;
@@ -66,14 +71,18 @@ nav {
                                                         background-color: var(--myColor-4);
                                                 }
                                                 &::before {
-                                                        bottom: 3px;
+                                                        bottom: -5px;
                                                         left: 0;
                                                 }
                                                 &::after {
-                                                        bottom: 0px;
+                                                        bottom: -2px;
                                                         right: 0;
                                                 }
-                                                &:hover {
+                                        }
+                                        &:hover {
+                                                transform: translateY(-3px) scale(1.1);
+
+                                                a.nav-link span {
                                                         color: var(--myColor-2);
 
                                                         &::before, &::after {
@@ -82,19 +91,15 @@ nav {
                                                                 transition-duration: 350ms;
                                                         }
                                                 }
-                                                &:active {
-                                                        color: var(--myColor-1);
-
+                                        }
+                                        &:active {
+                                                
+                                                span {
+                                                        color: var(--myColor-1) !important;
                                                         &::before, &::after {
                                                                 background-color: var(--myColor-2);
                                                         }
                                                 }
-                                        }
-                                        &:hover {
-                                                transform: translateY(-3px) scale(1.1);
-                                        }
-                                        &:active {
-                                                transform: translateY(-3px) scale(1.05);
                                         }
                                 }
                         }
@@ -346,6 +351,50 @@ nav {
                                         &:nth-child(3) {
                                                 animation-delay: 1.1s;
                                         }
+                                }
+                        }
+
+                        @include resp(850) {
+                                position: absolute;
+                                top: 90px;
+                                left: 50%;
+                                transform: translateX(-50%);
+                                background-color: color-mix(in srgb, var(--myColor-same-1) 50%, black 50%);
+                                box-shadow: 0 0 20px var(--myColor-same-2) inset;
+                                width: 90%;
+
+                                .navbar-nav {
+                                        li.nav-item {
+                                                padding-block: 5px;
+                                                width: 90%;
+                                                box-shadow: 0 0 20px var(--myColor-same-2) inset;
+                                                border-radius: 30px;
+
+                                                &:hover {
+                                                        transform: scale(1.03);
+
+                                                        a.nav-link span {
+                                                                color: var(--myColor-same-5) !important;
+                                                                &::before, &::after {
+                                                                        background-color: var(--myColor-same-5) !important;
+                                                                }
+                                                        }
+                                                }
+                                                
+                                                a.nav-link span {
+                                                        color: var(--myColor-same-4) !important;
+                                                        width: fit-content;
+                                                        margin: auto;
+                                                        
+                                                        &::before, &::after {
+                                                                background-color: var(--myColor-same-4) !important;
+                                                        }
+                                                }
+                                        }
+                                }
+
+                                .theme-btn {
+                                        box-shadow: none !important;
                                 }
                         }
                 }

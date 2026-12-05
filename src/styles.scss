@@ -59,6 +59,7 @@ body {
         background-color: color-mix(in srgb, var(--myColor-5) 50%, var(--wb) 100%);
         transition: background-color 0.3s ease, color 0.3s ease;
         height: 300vh;
+        overflow-x: hidden;
 }
 body::-webkit-scrollbar {
         width: 10px;

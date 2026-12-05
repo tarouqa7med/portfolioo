@@ -97,12 +97,13 @@
 }
 
 .card-swap-head {
+        padding-left: 35px !important;
   display: flex;
   flex: none;
   align-items: center;
   gap: 10px;
   min-width: 0;
-  height: 30px;
+  height: 50px;
   padding: 0 6px;
 }
 
@@ -118,7 +119,7 @@
 
 .card-swap-title {
   overflow: hidden;
-  font-size: 14px;
+  font-size: 25px;
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: -0.01em;
@@ -133,6 +134,10 @@
   overflow: hidden;
   border-radius: max(0px, calc(var(--swap-radius) - 6px));
   background: var(--swap-badge);
+  width: 98%;
+  height: 98%;
+  margin: auto;
+  margin-bottom: 5px;
 }
 
 .card-swap-media img {

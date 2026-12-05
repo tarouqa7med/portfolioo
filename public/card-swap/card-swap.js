@@ -3,13 +3,13 @@
 
   const THEMES = {
     dark: {
-      '--swap-tile': 'linear-gradient(180deg, #3a3644 0%, #27242f 100%)',
+      '--swap-tile': 'linear-gradient(180deg, var(--myColor-same-1) -100%, #27242f 100%)',
       '--swap-tile-edge': 'rgba(255, 255, 255, 0.07)',
       '--swap-tile-highlight': 'rgba(255, 255, 255, 0.12)',
       '--swap-shadow': '0 30px 60px -24px rgba(0, 0, 0, 0.8), 0 10px 24px -12px rgba(0, 0, 0, 0.55)',
       '--swap-media-edge': 'rgba(255, 255, 255, 0.06)',
-      '--swap-ink': '#f4f4f5',
-      '--swap-badge': 'rgba(255, 255, 255, 0.08)',
+      '--swap-ink': 'var(--myColor-same-5)',
+      '--swap-badge': 'var(--myColor-same-3)',
       '--swap-shade': '#100e15'
     },
     light: {
@@ -115,28 +115,28 @@
 
       this.options = {
         items: options.items || null,
-        width: options.width ?? 460,
-        height: options.height ?? 340,
-        cardDistance: options.cardDistance ?? 60,
-        verticalDistance: options.verticalDistance ?? 70,
-        depth: options.depth ?? 90,
-        skewAmount: options.skewAmount ?? 6,
-        visibleCards: options.visibleCards ?? 4,
-        delay: options.delay ?? 4000,
-        autoplay: options.autoplay ?? true,
-        pauseOnHover: options.pauseOnHover ?? true,
-        draggable: options.draggable ?? true,
-        speed: options.speed ?? 1,
-        bounce: options.bounce ?? 0.35,
-        parallax: options.parallax ?? 0.5,
-        hoverSpread: options.hoverSpread ?? 0.12,
-        dim: options.dim ?? 0.5,
-        cardRadius: options.cardRadius ?? 18,
-        intro: options.intro ?? true,
-        theme: options.theme ?? 'dark',
-        onCardClick: options.onCardClick || null,
-        onChange: options.onChange || null,
-        className: options.className || ''
+        width: 750,
+        height: 500,
+        cardDistance: 200,
+        verticalDistance: 100,
+        depth: 300,
+        skewAmount: 5,
+        visibleCards: 10,
+        delay: 3000,
+        autoplay: true,
+        pauseOnHover: true,
+        draggable: true,
+        speed: 0.85,
+        bounce: 1,
+        parallax: 1,
+        hoverSpread: 0,
+        dim: 0.5,
+        cardRadius: 50,
+        intro: true,
+        theme: 'dark',
+        onCardClick: null,
+        onChange: null,
+        className: ''
       };
 
       this._buildDOM();

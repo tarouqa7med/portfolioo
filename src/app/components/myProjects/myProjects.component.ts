@@ -119,7 +119,7 @@ export class MyProjectsComponent implements AfterViewInit, OnDestroy {
   private loadCardSwapScript(): Promise<void> {
     if (window.CardSwap) return Promise.resolve();
 
-    const src = new URL('card-swap.js', document.baseURI).href;
+    const src = new URL('card-swap/card-swap.js', document.baseURI).href;
     const existingScript = Array.from(document.scripts).find((script) => script.src === src);
     if (existingScript) {
       return new Promise((resolve, reject) => {
@@ -142,7 +142,7 @@ export class MyProjectsComponent implements AfterViewInit, OnDestroy {
   }
 
   private loadCardSwapStyles(): Promise<void> {
-    const href = new URL('card-swap.css', document.baseURI).href;
+    const href = new URL('card-swap/card-swap.css', document.baseURI).href;
     const existingLink = Array.from(document.querySelectorAll<HTMLLinkElement>('link[rel="stylesheet"]'))
       .find((link) => link.href === href);
     if (existingLink?.sheet) return Promise.resolve();

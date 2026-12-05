@@ -1,6 +1,5 @@
 .myProjects {
         min-height: 100vh;
-        color: var(--myColor-same-5);
 }
 
 .demo-header {
@@ -12,6 +11,8 @@
         h1 {
                 font-size: clamp(2rem, 5vw, 3rem);
                 letter-spacing: -0.02em;
+                color: var(--myColor-1);
+                transition-duration: 200ms;
         }
 
         p {

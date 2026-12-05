@@ -1,0 +1,20 @@
+<section class="myProjects py-5" aria-labelledby="projects-title">
+        <div class="container">
+                <div class="demo-header text-center">
+                        <h1 id="projects-title" class="fw-bold">My Projects</h1>
+                        <p>Drag or fling the front card, click a card behind, or use the arrow keys</p>
+                </div>
+
+                <div class="demo-stage-wrap mx-auto">
+                        <div #cardSwapRoot class="card-swap-host"></div>
+                </div>
+
+                <div class="demo-controls">
+                        <button class="demo-btn" type="button" (click)="previousProject()">← Previous</button>
+                        <button class="demo-btn" type="button" (click)="nextProject()">Next →</button>
+                        <button class="demo-btn" type="button" (click)="toggleTheme()">
+                                Switch to {{ theme === 'dark' ? 'Light' : 'Dark' }} Theme
+                        </button>
+                </div>
+        </div>
+</section>

@@ -49,10 +49,10 @@ export class MyProjectsComponent implements AfterViewInit, OnDestroy {
   private cardSwapRoot!: ElementRef<HTMLDivElement>;
 
   readonly projects: CardSwapItem[] = [
-    { title: 'Burger', image: '/images/pics/burger.png', alt: 'Burger project preview' },
-    { title: 'Burger Angular', image: '/images/pics/burger_angular.png', alt: 'Burger Angular project preview' },
-    { title: 'Fokir', image: '/images/pics/fokir.png', alt: 'Fokir project preview' },
-    { title: 'Gym Plus', image: '/images/pics/gym-plus.png', alt: 'Gym Plus project preview' },
+    { title: 'Burger', image: 'images/pics/burger.png', alt: 'Burger project preview' },
+    { title: 'Burger Angular', image: 'images/pics/burger_angular.png', alt: 'Burger Angular project preview' },
+    { title: 'Fokir', image: 'images/pics/fokir.png', alt: 'Fokir project preview' },
+    { title: 'Gym Plus', image: 'images/pics/gym-plus.png', alt: 'Gym Plus project preview' },
   ];
 
   activeIndex = 0;

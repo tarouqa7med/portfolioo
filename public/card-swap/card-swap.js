@@ -121,7 +121,7 @@
         verticalDistance: 75,
         depth: 200,
         skewAmount: 3,
-        visibleCards: 6,
+        visibleCards: 5,
         delay: 5000,
         autoplay: true,
         pauseOnHover: true,

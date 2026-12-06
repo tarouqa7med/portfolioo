@@ -134,10 +134,9 @@
   overflow: hidden;
   border-radius: max(0px, calc(var(--swap-radius) - 6px));
   background: var(--swap-badge);
-  width: 98%;
-  height: 98%;
+  width: 99%;
+  height: 99%;
   margin: auto;
-  margin-bottom: 5px;
 }
 
 .card-swap-media img {

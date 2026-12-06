@@ -1,4 +1,11 @@
 import { AfterViewInit, Component, ElementRef, OnDestroy, ViewChild } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Subscription } from 'rxjs';
+
+interface ApiProject {
+  projectName: string;
+  image: string;
+}
 
 interface CardSwapItem {
   title: string;
@@ -48,29 +55,48 @@ export class MyProjectsComponent implements AfterViewInit, OnDestroy {
   @ViewChild('cardSwapRoot', { static: true })
   private cardSwapRoot!: ElementRef<HTMLDivElement>;
 
-  readonly projects: CardSwapItem[] = [
-    { title: 'Burger', image: 'images/pics/burger.png', alt: 'Burger project preview' },
-    { title: 'Burger Angular', image: 'images/pics/burger_angular.png', alt: 'Burger Angular project preview' },
-    { title: 'Fokir', image: 'images/pics/fokir.png', alt: 'Fokir project preview' },
-    { title: 'Gym Plus', image: 'images/pics/gym-plus.png', alt: 'Gym Plus project preview' },
-  ];
+  private projects: CardSwapItem[] = [];
 
   activeIndex = 0;
   theme: 'dark' | 'light' = 'dark';
 
   private cardSwap?: CardSwapController;
   private destroyed = false;
+  private projectsSubscription?: Subscription;
+
+  constructor(private readonly http: HttpClient) {}
 
   ngAfterViewInit(): void {
     if (typeof window === 'undefined') return;
 
-    void this.initializeCardSwap().catch((error: unknown) => {
-      console.error('Failed to initialize the CardSwap component.', error);
-    });
+    this.projectsSubscription = this.http
+      .get<ApiProject[]>('https://tarouqa7med.github.io/portfolioo/api/api.json')
+      .subscribe({
+        next: (projects) => {
+          if (projects.length === 0) {
+            console.error('The projects API returned an empty list.');
+            return;
+          }
+
+          this.projects = projects.map((project) => ({
+            title: project.projectName,
+            image: project.image,
+            alt: `${project.projectName} project preview`,
+          }));
+
+          void this.initializeCardSwap().catch((error: unknown) => {
+            console.error('Failed to initialize the CardSwap component.', error);
+          });
+        },
+        error: (error: unknown) => {
+          console.error('Failed to fetch projects from the API.', error);
+        },
+      });
   }
 
   ngOnDestroy(): void {
     this.destroyed = true;
+    this.projectsSubscription?.unsubscribe();
     this.cardSwap?.destroy();
   }
 

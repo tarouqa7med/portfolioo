@@ -1,4 +1,4 @@
-<section class="myProjects py-5" aria-labelledby="projects-title">
+<section class="Projects py-5" id="Projects" aria-labelledby="projects-title">
         <div class="container">
                 <div class="demo-header text-center">
                         <h1 id="projects-title" class="fw-bold">My Projects</h1>
@@ -6,7 +6,22 @@
                 </div>
 
                 <div class="demo-stage-wrap mx-auto">
-                        <div #cardSwapRoot class="card-swap-host"></div>
+                        <div #cardSwapRoot class="card-swap-host">
+                                <div class="card-swap-slot" data-swap-index="0">
+                                        <div class="card-swap-card">
+                                                <div class="card-swap-item">
+                                                        <div class="card-swap-head">
+                                                                <span class="card-swap-title">Burger</span>
+                                                        </div>
+                                                        <div class="card-swap-media">
+                                                                <img src="images/pics/burger.png" alt="Burger project preview" draggable="false">
+                                                        </div>
+                                                </div>
+                                                <span class="card-swap-card-rim" aria-hidden="true"></span>
+                                        </div>
+                                        <span class="card-swap-shade" aria-hidden="true"></span>
+                                </div>
+                        </div>
                 </div>
 
                 <div class="demo-controls">

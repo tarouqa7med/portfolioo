@@ -11,6 +11,10 @@ nav {
         box-shadow: 0 0 20px var(--myColor-same-1);
         transition-duration: 500ms;
 
+        &.navbar-hidden {
+                transform: translateY(-100%);
+        }
+
         .container {
                 .navbar-brand {
                         position: relative;
@@ -83,7 +87,7 @@ nav {
                                                 transform: translateY(-3px) scale(1.1);
 
                                                 a.nav-link span {
-                                                        color: var(--myColor-2);
+                                                        color: var(--myColor-1);
 
                                                         &::before, &::after {
                                                                 width: 100%;

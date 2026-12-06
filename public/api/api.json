@@ -1,0 +1,106 @@
+[
+        {
+                "id": 1,
+                "projectName": "Kaffa",
+                "sourceCode": "https://github.com/tarouqa7med/Kaffa",
+                "demo": "https://tarouqa7med.github.io/Kaffa",
+                "image": "images/pics/kaffa.png",
+                "description": "A modern, responsive coffee shop and café website showcasing specialty blends, rich menu sections, customer testimonials, and smooth animations designed to deliver an inviting digital café experience."
+        },
+        {
+                "id": 2,
+                "projectName": "GYM-Plus New Design",
+                "sourceCode": "https://github.com/tarouqa7med/GYM-Plus_New-Design",
+                "demo": "https://tarouqa7med.github.io/GYM-Plus_New-Design",
+                "image": "images/pics/gym-plus_new-design.png",
+                "description": "An upgraded, modern redesign of the GYM-Plus fitness platform featuring bold typography, interactive training schedules, membership pricing plans, trainer profiles, and an energetic, fully responsive user interface."
+        },
+        {
+                "id": 3,
+                "projectName": "GYM-Plus",
+                "sourceCode": "https://github.com/tarouqa7med/GYM-Plus",
+                "demo": "https://tarouqa7med.github.io/GYM-Plus",
+                "image": "images/pics/gym-plus.png",
+                "description": "A responsive fitness and gym center website highlighting workout programs, class timetables, professional coaching staff, and membership packages with a clean layout tailored for health enthusiasts."
+        },
+        {
+                "id": 4,
+                "projectName": "Fokir",
+                "sourceCode": "https://github.com/tarouqa7med/Fokir",
+                "demo": "https://tarouqa7med.github.io/Fokir",
+                "image": "images/pics/fokir.png",
+                "description": "A sleek personal portfolio website built for creative professionals and developers to showcase skills, service offerings, filterable project galleries, client feedback, and a functional contact section."
+        },
+        {
+                "id": 5,
+                "projectName": "Nike",
+                "sourceCode": "https://github.com/tarouqa7med/Nike",
+                "demo": "https://tarouqa7med.github.io/Nike",
+                "image": "images/pics/nike.png",
+                "description": "A dynamic sportswear and sneaker e-commerce showcase inspired by Nike, featuring interactive product displays, color and size previews, promotional banners, and a responsive shopping-focused layout."
+        },
+        {
+                "id": 6,
+                "projectName": "Delici",
+                "sourceCode": "https://github.com/tarouqa7med/Delici",
+                "demo": "https://tarouqa7med.github.io/Delici",
+                "image": "images/pics/delici.png",
+                "description": "An elegant fine-dining restaurant website featuring curated food menus, chef specials, table reservation sections, atmospheric visuals, and smooth transitions crafted to elevate the online culinary presentation."
+        },
+        {
+                "id": 7,
+                "projectName": "Dine Out",
+                "sourceCode": "https://github.com/tarouqa7med/Dine_Out",
+                "demo": "https://tarouqa7med.github.io/Dine_Out",
+                "image": "images/pics/dine_out.png",
+                "description": "A vibrant restaurant and dining web application presenting categorized meal menus, customer reviews, team highlights, and responsive layouts built to attract food lovers across all screen sizes."
+        },
+        {
+                "id": 8,
+                "projectName": "L10N House",
+                "sourceCode": "https://github.com/tarouqa7med/L10N_House",
+                "demo": "https://tarouqa7med.github.io/L10N_House",
+                "image": "images/pics/l10nhouse.png",
+                "description": "A professional corporate website for a localization and translation agency, showcasing multilingual language services, industry solutions, client trust indicators, and streamlined quote request workflows."
+        },
+        {
+                "id": 9,
+                "projectName": "Burger",
+                "sourceCode": "https://github.com/tarouqa7med/Burger",
+                "demo": "https://tarouqa7med.github.io/Burger",
+                "image": "images/pics/burger.png",
+                "description": "An appetizing fast-food and burger restaurant website highlighting signature burgers, combo deals, interactive menu sections, and bold visual styling optimized for smooth browsing on desktop and mobile."
+        },
+        {
+                "id": 10,
+                "projectName": "Gallery Angular",
+                "sourceCode": "https://github.com/tarouqa7med/Gallery_Angular",
+                "demo": "https://tarouqa7med.github.io/Gallery_Angular",
+                "image": "images/pics/gallery_angular.png",
+                "description": "A modular, component-driven image gallery application built with Angular and TypeScript, offering organized visual collections, interactive modal previews, category filtering, and fast client-side navigation."
+        },
+        {
+                "id": 11,
+                "projectName": "Burger Angular",
+                "sourceCode": "https://github.com/tarouqa7med/Burger_Angular",
+                "demo": "https://tarouqa7med.github.io/Burger_Angular",
+                "image": "images/pics/burger_angular.png",
+                "description": "A single-page burger restaurant web application developed with Angular and TypeScript, featuring reusable UI components, dynamic menu routing, interactive meal previews, and responsive styling."
+        },
+        {
+                "id": 12,
+                "projectName": "TM_News",
+                "sourceCode": "https://github.com/tarouqa7med/TM_News",
+                "demo": "https://tarouqa7med.github.io/TM_News",
+                "image": "images/pics/tm_news.png",
+                "description": "A responsive news portal web application delivering breaking headlines, categorized articles across business, sports, and technology, and clean card layouts for effortless reading across devices."
+        },
+        {
+                "id": 13,
+                "projectName": "Gallery",
+                "sourceCode": "https://github.com/tarouqa7med/Gallery",
+                "demo": "https://tarouqa7med.github.io/Gallery",
+                "image": "images/pics/gallery.png",
+                "description": "A clean, responsive photo gallery web project showcasing curated visual collections with grid layouts, hover effects, and interactive image viewing built using core front-end web technologies."
+        }
+]
